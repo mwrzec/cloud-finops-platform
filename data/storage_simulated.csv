@@ -1,0 +1,7 @@
+category,size_gb,access_pattern,avg_age_days,gb_read_per_month,current_class,monthly_growth_pct,data_source
+Application files,200,Frequent,20,400,S3 Standard,3,SIMULATED
+Current reports,100,Frequent,15,150,S3 Standard,5,SIMULATED
+Historical reports,500,Infrequent,400,20,S3 Standard,2,SIMULATED
+Old logs,300,Rare,250,2,S3 Standard,8,SIMULATED
+Database backups (S3 copies),400,Periodic,60,10,S3 Standard,4,SIMULATED
+Analytics raw data,650,Infrequent,180,60,S3 Standard,6,SIMULATED

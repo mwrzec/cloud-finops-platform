@@ -1,0 +1,9 @@
+# Floci - local AWS emulator (https://github.com/floci-io/floci)
+services:
+  floci:
+    image: floci/floci:latest
+    container_name: floci
+    ports:
+      - "4566:4566"
+    environment:
+      - AWS_DEFAULT_REGION=us-east-1

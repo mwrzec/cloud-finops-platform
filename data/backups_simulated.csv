@@ -1,0 +1,6 @@
+resource,department,full_size_gb,daily_change_pct,retention_days,frequency,data_source
+rds-ecommerce-prod,E-commerce,250,4,90,Daily,SIMULATED
+ebs-web-volumes,E-commerce,120,2,90,Daily,SIMULATED
+ebs-dev-volumes,Development,200,6,60,Daily,SIMULATED
+dynamodb-support,Customer Services,40,3,35,Daily,SIMULATED
+ebs-analytics,Analytics,300,5,90,Daily,SIMULATED

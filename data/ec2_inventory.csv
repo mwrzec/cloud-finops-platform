@@ -1,0 +1,11 @@
+instance_id,name,department,instance_type,environment,hourly_usd,monthly_usd
+i-0a01,dev-build-01,Development,t3.xlarge,Development,0.1664,121.47
+i-0a02,dev-build-02,Development,t3.xlarge,Development,0.1664,121.47
+i-0a03,dev-test-01,Development,t3.large,Development,0.0832,60.74
+i-0a04,web-01,E-commerce,m5.xlarge,Production,0.192,140.16
+i-0a05,web-02,E-commerce,m5.xlarge,Production,0.192,140.16
+i-0a06,web-03,E-commerce,m5.xlarge,Production,0.192,140.16
+i-0a07,api-01,E-commerce,m5.2xlarge,Production,0.384,280.32
+i-0a08,etl-01,Analytics,r5.xlarge,Production,0.252,183.96
+i-0a09,etl-02,Analytics,c5.xlarge,Production,0.17,124.1
+i-0a10,reporting-01,Analytics,m5.large,Production,0.096,70.08
