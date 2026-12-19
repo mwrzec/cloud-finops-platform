@@ -10,7 +10,7 @@ The figures used throughout this report are based on simulated data as Floci doe
 
 ## Current spending
 
-My monthly spend from June to November of 2026:
+The company's monthly spend from June to November of 2026:
 
 - June: $4,986
 - July: $5,203
@@ -19,9 +19,9 @@ My monthly spend from June to November of 2026:
 - October: $6,289
 - November: $6,706
 
-From June to November my monthly spending increased about 35% overall. My spending in November was $1,706 over my monthly budget limit. Based on this, I predict spending will increase to about $6,940 in December and $7,630 in February.
+From June to November the company's monthly spending increased about 35% overall. The company's spending in November was $1,706 over the monthly budget limit. Based on this, I predict spending will increase to about $6,940 in December and $7,630 in February.
 
-The largest monthly expense is EC2 which was $3,066 in November. The other two major expenses are S3 which was $1,003 and RDS which was $997. Approximately 70% of the cost is associated with my use of us-east-1.
+The largest monthly expense is EC2 which was $3,066 in November. The other two major expenses are S3 which was $1,003 and RDS which was $997. Approximately 70% of the cost is associated with the company's use of us-east-1.
 
 An outlier to note is on 14 October, cost spiked to $433 due to some heavy Athena queries, also in November, specifically late November, costs spiked again due to heavy Black Friday traffic.
 
