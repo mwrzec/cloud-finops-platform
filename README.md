@@ -4,7 +4,7 @@ Term project - Marcel Wrzecionek
 
 I created a Streamlit dashboard to analyze AWS costs and cost optimization ideas.
 
-The app uses Floci, which runs AWS APIs on Docker, instead of AWS and Boto3.
+The app uses Floci, which runs AWS APIs on Docker, instead of real AWS. It connects to it with Boto3.
 
 The report can be found in REPORT.md and screenshots in the screenshots directory.
 
